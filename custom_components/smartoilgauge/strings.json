@@ -1,0 +1,18 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to Smart Oil Gauge",
+        "description": "Enter the credentials you use at app.smartoilgauge.com.",
+        "data": {
+          "username": "Email",
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Invalid username or password",
+      "cannot_connect": "Unable to connect to Smart Oil Gauge"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "domain": "smartoilgauge",
+  "name": "Smart Oil Gauge",
+  "version": "0.1.0",
+  "documentation": "https://github.com/sp32087/ha-smartoilgauge",
+  "requirements": [],
+  "config_flow": true,
+  "codeowners": [
+    "@sp32087"
+  ],
+  "iot_class": "cloud_polling",
+  "loggers": [
+    "smartoilgauge"
+  ]
+}
